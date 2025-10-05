@@ -1,0 +1,690 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+body {
+    background: #f5f7fa;
+    color: #2a3140;
+    font-family: 'Montserrat', 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+}
+.simple-hero {
+    background: #f5f7fa;
+    padding: 48px 0 0 0;
+    position: relative;
+    overflow: hidden;
+}
+.simple-hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+    min-height: 80vh;
+    z-index: 2;
+    position: relative;
+}
+.simple-hero-left {
+    flex: 1 1 0%;
+    max-width: 600px;
+    z-index: 2;
+}
+.simple-hero-pretitle {
+    color: #e57373;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+}
+.simple-hero-title {
+    font-family: 'Georgia', serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #22325c;
+    margin: 0 0 18px 0;
+    line-height: 1.1;
+}
+.simple-hero-title .highlight {
+    color: #e57373;
+    font-weight: 700;
+}
+.hero-name {
+    color: #2a3140;
+    font-size: 2.3rem;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.simple-hero-desc {
+    color: #5a6270;
+    font-size: 1.15rem;
+    margin-bottom: 32px;
+    max-width: 90%;
+}
+.simple-hero-actions {
+    display: flex;
+    gap: 18px;
+}
+.simple-btn {
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 14px 36px;
+    text-decoration: none;
+    border: 2px solid #e57373;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    display: inline-block;
+    box-shadow: 0 2px 12px 0 #e5737322;
+}
+.simple-btn-main {
+    background: #e57373;
+    color: #fff;
+    border: 2px solid #e57373;
+}
+.simple-btn-main:hover {
+    background: #d32f2f;
+    border-color: #d32f2f;
+    box-shadow: 0 4px 24px 0 #e5737355;
+}
+.simple-btn-outline {
+    background: transparent;
+    color: #d32f2f;
+    border: 2px solid #e57373;
+}
+.simple-btn-outline:hover {
+    background: #fbe9e7;
+    color: #d32f2f;
+    box-shadow: 0 2px 12px 0 #e5737322;
+}
+.simple-hero-right {
+    flex: 1 1 0%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2;
+}
+.avatar-illu-bg {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  
+}
+.img-bulat {
+  border-radius: 50%;
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+.hero-wave {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+.section {
+    max-width: 1100px;
+    margin: 56px auto;
+    padding: 56px 48px 48px 48px;
+    background: #f5f7fa;
+    border-radius: 32px;
+    box-shadow: 0 8px 40px 0 #e0e4ea, 0 0 0 1px #e0e4ea;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+.section h2 {
+    color: #22325c;
+    margin-top: 0;
+    font-family: 'Georgia', serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+}
+.section p, .section ul, .section .skills-grid, .section .projects {
+    font-size: 1.18rem;
+    color: #5a6270;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+.section ul {
+    padding-left: 1.5em;
+}
+.section li {
+    margin-bottom: 0.7em;
+}
+.skills-grid {
+    gap: 32px;
+    margin-top: 24px;
+}
+.skill {
+    width: 100px;
+}
+.skill img {
+    width: 56px;
+    height: 56px;
+}
+.projects {
+    gap: 32px;
+}
+/* Responsive Image Utility */
+.img-responsive {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px #e0e4ea;
+    object-fit: cover;
+}
+.project {
+    background: #fff;
+    border-radius: 18px;
+    padding: 24px 20px;
+    box-shadow: 0 2px 16px #e0e4ea;
+    transition: box-shadow 0.2s;
+}
+.project:hover {
+    box-shadow: 0 8px 32px #e5737322;
+}
+.contact-form {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px #e0e4ea;
+    padding: 24px 18px;
+    margin-bottom: 18px;
+}
+.contact-form input, .contact-form textarea {
+    background: #f5f7fa;
+    border: 1px solid #e57373;
+}
+.contact-form button {
+    background: #e57373;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 0;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.contact-form button:hover {
+    background: #d32f2f;
+    color: #fff;
+}
+.contact-links {
+    margin-top: 18px;
+}
+.contact-links a {
+    color: #e57373;
+    text-decoration: none;
+    margin: 0 6px;
+    font-weight: 600;
+}
+.contact-links a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 900px) {
+    .section { padding: 18px 4px; border-radius: 18px; }
+    .skills-grid { gap: 14px; }
+    .skill { width: 70px; }
+    .skill img { width: 36px; height: 36px; }
+    .section h2 { font-size: 1.4rem; }
+}
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 16px;
+}
+.skill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90px;
+}
+.skill img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 8px;
+}
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 24px;
+}
+.project {
+    background: #f5f7fa;
+    border-radius: 10px;
+    padding: 18px;
+    box-shadow: 0 0 8px #e0e4ea;
+}
+.exp-list {
+    padding-left: 1.2em;
+}
+.exp-list li {
+    margin-bottom: 0.7em;
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+}
+.contact-form input, .contact-form textarea {
+    border-radius: 6px;
+    border: 1px solid #e57373;
+    padding: 10px;
+    background: #fff;
+    color: #2a3140;
+    font-size: 1em;
+}
+.contact-form button {
+    background: #e57373;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 0;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.contact-form button:hover {
+    background: #d32f2f;
+    color: #fff;
+}
+.contact-links {
+    margin-top: 18px;
+}
+.contact-links a {
+    color: #e57373;
+    text-decoration: none;
+    margin: 0 6px;
+}
+.contact-links a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 900px) {
+    .simple-hero-inner { flex-direction: column; padding: 0 10px; }
+    .simple-hero-left, .simple-hero-right { max-width: 100%; }
+    .simple-hero-right { margin-top: 32px; }
+    .simple-hero-title { font-size: 2.1rem; }
+    .hero-name { font-size: 1.3rem; }
+    .section { padding: 16px 4px; }
+    .skills-grid { gap: 12px; }
+    .skill { width: 70px; }
+    .skill img { width: 36px; height: 36px; }
+}
+</style>
+</head>
+<body>
+            <header class="simple-hero">
+                <div class="simple-hero-inner">
+                    <div class="simple-hero-left">
+                        <div class="simple-hero-pretitle">
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" style="vertical-align:middle;margin-right:8px;"><circle cx="18" cy="18" r="16" stroke="#e57373" stroke-width="2" fill="none"/></svg>
+                            <span>GET EVERY SINGLE SOLUTIONS.</span>
+                        </div>
+                        <h1 class="simple-hero-title">
+                            <span>I'm <span class="highlight">Creative Enginer & Problem Solver</span></span><br>
+                            <span class="hero-name">Sabar24</span>
+                        </h1>
+                        <p class="simple-hero-desc">Menciptakan solusi kreatif dan fungsional untuk kebutuhan digital Anda. Berpengalaman di bidang desain, pemrograman, dan jaringan. Siap membantu Anda berkembang!</p>
+                        <div class="simple-hero-actions">
+                            <a href="#about" class="simple-btn simple-btn-main">Learn More</a>
+                            <a href="#contact" class="simple-btn simple-btn-outline">Hire Me</a>
+                        </div>
+                    </div>
+                    <div class="simple-hero-right">
+                       
+                        <div class="avatar-illu-bg">
+                            <img src="logo_hero.jpg" alt="Logo" class="img-bulat" style="max-width:220px;max-height:260px;" />
+                           
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-wave">
+                    <svg width="100%" height="60" viewBox="0 0 1440 60" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                        <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#e0e4ea"/>
+                    </svg>
+                </div>
+            </header>
+    <main>
+        <section id="about" class="section">
+            <h2>Tentang Saya</h2>
+            <p>Halo! Saya Sabar24, seorang engineer, programmer, dan network tinkerer. Saya suka mengutak-atik hardware & software, bereksperimen dengan elektronik, dan juga aktif di dunia calisthenics. <b>Fun fact:</b> Saya suka mencoba OS baru dan membuat alat sederhana untuk memudahkan hidup sehari-hari!</p>
+        </section>
+        <section id="skills" class="section">
+            <h2>Skillset / Tech Stack</h2>
+            <div class="skills-grid">
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" title="HTML"><span>HTML</span></div>
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript"><span>JavaScript</span></div>
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Shell" title="Shell"><span>Shell</span></div>
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python"><span>Python</span></div>
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" title="Linux"><span>Linux</span></div>
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino"><span>Arduino</span></div>
+                <div class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" title="GitHub"><span>GitHub</span></div>
+                <div class="skill"><img class="skill-wide" src="https://img.shields.io/badge/Networking-0078D4?logo=cisco&logoColor=white" alt="Networking" title="Networking"><span>Networking</span></div>
+                <div class="skill"><img class="skill-wide" src="https://img.shields.io/badge/Calisthenics-FFD700?logo=spacex&logoColor=black" alt="Calisthenics" title="Calisthenics"><span>Calisthenics</span></div>
+            </div>
+        </section>
+        <section id="portfolio" class="section">
+            <h2>Project / Portfolio</h2>
+            <div class="projects">
+                <div class="project">
+                    <h3>Codam Check</h3>
+                    <p>Tool pengecekan otomatis untuk proyek internal. <a href="https://github.com/Sabar24/Codam.chek" target="_blank">GitHub Repo</a></p>
+                </div>
+                <div class="project">
+                    <h3>Bot WA Absensi Simple</h3>
+                    <p>Bot WhatsApp untuk sistem absensi sederhana. <a href="https://github.com/Sabar24/bot-absensi-simple" target="_blank">GitHub Repo</a></p>
+                </div>
+                <div class="project">
+                    <h3>Spamssid Simple</h3>
+                    <p>Tools belajar networking sederhana. <a href="https://github.com/Sabar24/Spamssid_simple" target="_blank">GitHub Repo</a></p>
+                </div>
+                <div class="project">
+                    <h3>Projek Web Gabut</h3>
+                    <p>Website eksperimen HTML/CSS. <a href="https://github.com/fivegaming24/fivegaming24.github.io" target="_blank">GitHub Repo</a> | <a href="https://fivegaming24.github.io/" target="_blank">Live Demo</a></p>
+                </div>
+            </div>
+        </section>
+        <section id="experience" class="section">
+            <h2>Experience</h2>
+            <ul class="exp-list">
+                <li><b>Freelance Programmer</b> (2023–sekarang) – Membuat tools dan bot sederhana untuk kebutuhan komunitas.</li>
+                <li><b>Network Enthusiast</b> (2022–sekarang) – Aktif eksperimen jaringan dan perangkat keras.</li>
+                <li><b>Open Source Contributor</b> (2024) – Berkontribusi pada proyek open source di GitHub.</li>
+            </ul>
+        </section>
+        <section id="contact" class="info-cards-section">
+            <div class="info-cards-bg"></div>
+            <div class="info-cards-grid">
+                <div class="info-card">
+                    <div class="info-card-icon"><svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#c7a98b"/><path d="M24 14v10l7 4" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3>Blog & Catatan</h3>
+                    <p>Eksperimen coding, elektronika, dan fitness akan hadir di sini!</p>
+                    <a href="#" class="info-card-link">More</a>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-icon"><svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#c7a98b"/><path d="M24 16a8 8 0 100 16 8 8 0 000-16zm0 0v8l6 3" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3>Instagram Feed</h3>
+                    <p>Integrasi feed Instagram otomatis akan segera hadir.<br><a href="https://instagram.com/sabar__24" target="_blank">@sabar__24</a></p>
+                    <a href="#" class="info-card-link">More</a>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-icon"><svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#c7a98b"/><path d="M16 32l8-16 8 16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3>GitHub Pinned Projects</h3>
+                    <p>Integrasi API GitHub untuk pinned project akan segera hadir.</p>
+                    <a href="#" class="info-card-link">More</a>
+                </div>
+                <div class="info-card">
+                    <div class="info-card-icon"><svg width="48" height="48" fill="none" viewBox="0 0 48 48"><circle cx="24" cy="24" r="24" fill="#c7a98b"/><path d="M16 32h16M24 16v16" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3>Kontak</h3>
+                    <p>Email, Instagram, dan GitHub. Kirim pesan langsung atau hubungi via sosial media.</p>
+                    <a href="#contact-form" class="info-card-link">More</a>
+                </div>
+            </div>
+      
+    </main>
+<script>
+// Dark/Light mode toggle
+const modeToggle = document.getElementById('modeToggle');
+modeToggle.addEventListener('click', function() {
+    document.body.classList.toggle('light-mode');
+    modeToggle.textContent = document.body.classList.contains('light-mode') ? '☀️' : '🌙';
+});
+</script>
+<style>
+body {
+    background: #f5f7fa;
+    color: #2a3140;
+    font-family: 'Montserrat', 'Georgia', serif;
+    margin: 0;
+    /* Section Card Style */
+    .section {
+        max-width: 1100px;
+        margin: 56px auto;
+        padding: 56px 48px 48px 48px;
+        background: #f5f7fa;
+        border-radius: 32px;
+        box-shadow: 0 8px 40px 0 #e0e4ea, 0 0 0 1px #e0e4ea;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        position: relative;
+    }
+    .section h2 {
+        color: #22325c;
+        margin-top: 0;
+        font-family: 'Georgia', serif;
+        font-size: 2.6rem;
+        font-weight: 700;
+        margin-bottom: 18px;
+        letter-spacing: 0.5px;
+    }
+    .section p, .section ul, .section .skills-grid, .section .projects {
+        font-size: 1.18rem;
+        color: #5a6270;
+        margin-bottom: 18px;
+        line-height: 1.7;
+    }
+    .section ul {
+        padding-left: 1.5em;
+    }
+    .section li {
+        margin-bottom: 0.7em;
+    }
+    .skills-grid {
+        gap: 32px;
+        margin-top: 24px;
+    }
+    .skill {
+        width: 100px;
+    }
+    .skill img {
+        width: 56px;
+        height: 56px;
+    }
+    .projects {
+        gap: 32px;
+    .skill-wide {
+        width: 120px !important;
+        height: 48px !important;
+        object-fit: contain;
+        margin-bottom: 8px;
+    }
+    }
+    .project {
+        background: #fff;
+        border-radius: 18px;
+        padding: 24px 20px;
+        box-shadow: 0 2px 16px #e0e4ea;
+        transition: box-shadow 0.2s;
+    }
+    .project:hover {
+        box-shadow: 0 8px 32px #e5737322;
+    }
+    .contact-form {
+        background: #fff;
+        border-radius: 14px;
+        box-shadow: 0 2px 12px #e0e4ea;
+        padding: 24px 18px;
+        margin-bottom: 18px;
+    }
+    .contact-form input, .contact-form textarea {
+        background: #f5f7fa;
+        border: 1px solid #e57373;
+    }
+    .contact-icons {
+        display: flex;
+        gap: 36px;
+        justify-content: flex-start;
+        align-items: center;
+        margin-top: 18px;
+        margin-bottom: 18px;
+    }
+    .contact-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 2px 12px #e0e4ea;
+        transition: box-shadow 0.2s, transform 0.2s;
+        text-decoration: none;
+    }
+    .contact-icon:hover {
+        box-shadow: 0 8px 32px #e5737355;
+        transform: translateY(-4px) scale(1.07);
+    }
+    }
+    /* Info Cards Section */
+    .info-cards-section {
+        position: relative;
+        background: #f5f7fa;
+        padding: 0 0 64px 0;
+        z-index: 2;
+        padding-top: 100px;
+    }
+    .info-cards-bg {
+        position: absolute;
+        top: 20px; left: 0; right: 0; height: 180px;
+        background: #c7a98b;
+        width: auto;
+     
+        z-index: 1;
+    }
+    .info-cards-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 36px;
+        position: relative;
+        z-index: 2;
+        top: 25px;
+        margin-top: -90px;
+    }
+    .info-card {
+        background: #fff;
+        border-radius: 18px;
+        box-shadow: 0 2px 16px #e0e4ea;
+        padding: 32px 24px 28px 24px;
+        width: 260px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        transition: box-shadow 0.2s, transform 0.2s;
+        min-height: 320px;
+    }
+    .info-card:hover {
+        box-shadow: 0 8px 32px #c7a98b55;
+        transform: translateY(-8px) scale(1.03);
+    }
+    .info-card-icon {
+        margin-bottom: 18px;
+    }
+    .info-card h3 {
+        color: #22325c;
+        font-size: 1.25rem;
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        margin: 0 0 10px 0;
+        letter-spacing: 0.5px;
+    }
+    .info-card p {
+        color: #5a6270;
+        font-size: 1.05rem;
+        text-align: center;
+        margin-bottom: 18px;
+    }
+    .info-card-link {
+        color: #c7a98b;
+        font-weight: 700;
+        text-decoration: none;
+        border-bottom: 1.5px solid #c7a98b;
+        transition: color 0.2s, border-color 0.2s;
+        font-size: 1.05rem;
+    }
+    .info-card-link:hover {
+        color: #a67c52;
+        border-color: #a67c52;
+    }
+    @media (max-width: 1100px) {
+        .info-cards-grid { gap: 18px; }
+        .info-card { width: 210px; min-height: 260px; padding: 22px 10px 18px 10px; }
+    }
+    @media (max-width: 900px) {
+        .section { padding: 18px 4px; border-radius: 18px; }
+        .skills-grid { gap: 14px; }
+        .skill { width: 70px; }
+        .skill img { width: 36px; height: 36px; }
+        .section h2 { font-size: 1.4rem; }
+        .info-cards-grid { flex-direction: column; align-items: center; gap: 18px; margin-top: -60px; }
+        .info-card { width: 90vw; min-width: 0; }
+    }
+.avatar-illu-bg {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+.avatar-shadow {
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    width: 180px;
+    height: 30px;
+    background: radial-gradient(ellipse at center, #e0e4ea 60%, transparent 100%);
+    transform: translateX(-50%);
+    z-index: 1;
+    opacity: 0.7;
+}
+.hero-wave {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+    pointer-events: none;
+}
+@media (max-width: 900px) {
+    .simple-hero-inner { flex-direction: column; padding: 0 10px; }
+    .simple-hero-left, .simple-hero-right { max-width: 100%; }
+    .simple-hero-right { margin-top: 32px; }
+    .simple-hero-title { font-size: 2.1rem; }
+    .hero-name { font-size: 1.3rem; }
+}
+/* Footer Copyright */
+.footer-copyright {
+    text-align: center;
+    color: #a67c52;
+    font-size: 1.05rem;
+    padding: 32px 0 18px 0;
+    background: transparent;
+    letter-spacing: 0.5px;
+}
+</style>
+    <footer class="footer-copyright">
+        &copy; 2025 Sabar24. All rights reserved.
+    </footer>
+</body>
+</html>
